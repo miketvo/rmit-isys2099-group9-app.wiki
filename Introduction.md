@@ -1,0 +1,5 @@
+# Welcome to the rmit-isys2099-group9-app backend wiki!
+
+This wiki contains documentation for the API endpoints used by the rmit-isys2099-group9-app project. The API is designed to support two front-end applications: a mall application and a warehouse dashboard application. The mall application is used by customers to browse and purchase products, while the warehouse dashboard application is used by warehouse staff to manage inventory and orders.
+
+To use the API, you’ll need to make sure that your local instances of MySQL and MongoDB are running and have been initialized according to the instructions provided in the README file. Once you’ve done that, you can start the API server and the front-end applications using the commands provided in the [README](https://github.com/miketvo/rmit-isys2099-group9-app/blob/main/README.md).
